@@ -1,7 +1,35 @@
 {
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "source": "한국부동산원 청약홈 (공공데이터포털)",
   "data": [
+    {
+      "name": "용인 양지 서희스타힐스 하이뷰(조합원취소분)(2회차)",
+      "region": "경기",
+      "addr": "경기도 용인시 처인구 양지읍 양지리 산105-8번지 일원",
+      "type": "민영",
+      "units": 5,
+      "notice": "2026-12-03",
+      "rcBgn": "2026-12-14",
+      "rcEnd": "2026-12-15",
+      "win": "2026-12-21",
+      "dev": "(주)서희건설",
+      "tel": "15447885",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000619&pblancNo=2026000619"
+    },
+    {
+      "name": "서초 롯데캐슬 아트팰리스",
+      "region": "서울",
+      "addr": "서울특별시 서초구 서초동 1448번지",
+      "type": "민영",
+      "units": 146,
+      "notice": "2026-12-03",
+      "rcBgn": "2026-12-14",
+      "rcEnd": "2026-12-17",
+      "win": "2026-12-23",
+      "dev": "롯데건설(주)",
+      "tel": "15518567",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547"
+    },
     {
       "name": "의왕역 한신더휴(조합원 취소분)",
       "region": "경기",
@@ -1373,34 +1401,6 @@
       "dev": "(주)서희건설",
       "tel": "15550074",
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000431&pblancNo=2026000431"
-    },
-    {
-      "name": "천안 아이파크 시티 4단지",
-      "region": "충남",
-      "addr": "충청남도 천안시 서북구 부대동 384-20번지 일원",
-      "type": "민영",
-      "units": 777,
-      "notice": "2026-09-04",
-      "rcBgn": "2026-09-14",
-      "rcEnd": "2026-09-16",
-      "win": "2026-09-23",
-      "dev": "아이파크현대산업개발주식회사",
-      "tel": "15555110",
-      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000426&pblancNo=2026000426"
-    },
-    {
-      "name": "두정역 푸르지오 그랑피크",
-      "region": "충남",
-      "addr": "충청남도 천안시 서북구 성정동 511번지",
-      "type": "민영",
-      "units": 1438,
-      "notice": "2026-09-04",
-      "rcBgn": "2026-09-14",
-      "rcEnd": "2026-09-16",
-      "win": "2026-09-22",
-      "dev": "(주)대우건설",
-      "tel": "16007710",
-      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000423&pblancNo=2026000423"
     }
   ]
 }
