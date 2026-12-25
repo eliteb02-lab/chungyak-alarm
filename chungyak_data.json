@@ -1,7 +1,49 @@
 {
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "source": "한국부동산원 청약홈 (공공데이터포털)",
   "data": [
+    {
+      "name": "서대문포레스트힐 중앙하이츠",
+      "region": "서울",
+      "addr": "서울특별시 서대문구 홍은동 322-1 일원",
+      "type": "민영",
+      "units": 77,
+      "notice": "2026-12-24",
+      "rcBgn": "2027-01-04",
+      "rcEnd": "2027-01-07",
+      "win": "2027-01-13",
+      "dev": "씨에이이앤씨 주식회사",
+      "tel": "18996730",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000652&pblancNo=2026000652"
+    },
+    {
+      "name": "디에이치 반포124",
+      "region": "서울",
+      "addr": "서울특별시 서초구 반포동 810번지 일대",
+      "type": "민영",
+      "units": 1801,
+      "notice": "2026-12-24",
+      "rcBgn": "2027-01-04",
+      "rcEnd": "2027-01-07",
+      "win": "2027-01-13",
+      "dev": "현대건설(주)",
+      "tel": "0266776080",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000608&pblancNo=2026000608"
+    },
+    {
+      "name": "천안역 파크드림 리센트",
+      "region": "충남",
+      "addr": "충청남도 천안시 서북구 성정동 212-1번지 일원",
+      "type": "민영",
+      "units": 267,
+      "notice": "2026-12-24",
+      "rcBgn": "2027-01-18",
+      "rcEnd": "2027-01-20",
+      "win": "2027-01-26",
+      "dev": "에이치에스화성(주)",
+      "tel": "15333015",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000534&pblancNo=2026000534"
+    },
     {
       "name": "영등포자이 디그니티(조합원 취소분)",
       "region": "서울",
@@ -1359,48 +1401,6 @@
       "dev": "지에스건설(주)",
       "tel": "18335755",
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000469&pblancNo=2026000469"
-    },
-    {
-      "name": "진도 승원팰리체 더 테라스",
-      "region": "전남",
-      "addr": "전남광주통합특별시 진도군 진도읍 교동리 618번지 일원",
-      "type": "민영",
-      "units": 58,
-      "notice": "2026-10-08",
-      "rcBgn": "2026-10-13",
-      "rcEnd": "2026-10-15",
-      "win": "2026-10-21",
-      "dev": "승원건영 주식회사",
-      "tel": "16444448",
-      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000466&pblancNo=2026000466"
-    },
-    {
-      "name": "힐스테이트 거제시그니처(1회차)",
-      "region": "경남",
-      "addr": "경상남도 거제시 옥포동 1670번지 일원",
-      "type": "민영",
-      "units": 356,
-      "notice": "2026-10-08",
-      "rcBgn": "2026-10-19",
-      "rcEnd": "2026-10-21",
-      "win": "2026-10-27",
-      "dev": "현대엔지니어링(주)",
-      "tel": "18111100",
-      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000464&pblancNo=2026000464"
-    },
-    {
-      "name": "산곡역자이힐스테이트앤하늘채",
-      "region": "인천",
-      "addr": "인천광역시 부평구 산곡동 10번지 일원(산곡6 주택재개발정비사업)",
-      "type": "민영",
-      "units": 1289,
-      "notice": "2026-10-08",
-      "rcBgn": "2026-10-19",
-      "rcEnd": "2026-10-21",
-      "win": "2026-10-27",
-      "dev": "지에스건설(주), 현대건설(주), 코오롱글로벌(주)",
-      "tel": "18332563",
-      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000458&pblancNo=2026000458"
     }
   ]
 }
